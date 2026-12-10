@@ -13,7 +13,7 @@ test.describe('internet Login', () => {
         await expect(page).toHaveURL(/\/secure/);
 
         await expect(page.locator('h2'))
-            .toHaveText('Secure Areahh');
+            .toHaveText('Secure Area');
     });
 });
 
